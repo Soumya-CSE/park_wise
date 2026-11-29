@@ -9,6 +9,7 @@ from app import create_app  # noqa: E402
 from billing import calculate_fee  # noqa: E402
 from config import Config  # noqa: E402
 
+
 RATES = Config.RATES
 T0 = datetime(2026, 1, 1, 10, 0, 0)
 
@@ -177,3 +178,5 @@ def test_security_headers(client):
     r = client.get("/login")
     assert r.headers["X-Frame-Options"] == "DENY"
     assert "default-src 'self'" in r.headers["Content-Security-Policy"]
+
+
