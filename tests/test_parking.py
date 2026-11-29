@@ -57,7 +57,7 @@ def login(client, user="admin", pw="Admin@12345"):
     return client.post("/login", data={"username": user, "password": pw}, follow_redirects=True)
 
 
-# ---------------------------------------------------------------- auth
+# ------------------------------------------------------------ authentication
 def test_login_required_redirect(client):
     r = client.get("/")
     assert r.status_code == 302 and "/login" in r.headers["Location"]
