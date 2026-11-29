@@ -46,7 +46,7 @@ def test_invalid_inputs():
         calculate_fee("car", T0, T0 - timedelta(minutes=1), RATES)
 
 
-# ---------------------------------------------------------------- app fixtures
+# ------------------------------------------------------------ app fixtures
 @pytest.fixture()
 def client(tmp_path):
     app = create_app({"TESTING": True, "DATABASE": str(tmp_path / "t.db"), "SECRET_KEY": "x"})
