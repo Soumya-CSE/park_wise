@@ -1,7 +1,6 @@
 import os
 import sys
 from datetime import datetime, timedelta
-
 import pytest
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -14,7 +13,7 @@ RATES = Config.RATES
 T0 = datetime(2026, 1, 1, 10, 0, 0)
 
 
-# ---------------------------------------------------------------- billing
+# -------------------------------------------------------------- billing
 def test_grace_period_is_free():
     assert calculate_fee("car", T0, T0 + timedelta(minutes=5), RATES) == 0
 
