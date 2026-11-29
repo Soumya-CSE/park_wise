@@ -96,7 +96,7 @@ def test_csrf_enforced(tmp_path):
     assert c.post("/login", data={"username": "admin", "password": "Admin@12345"}).status_code == 400
 
 
-# ---------------------------------------------------------------- parking flow
+# ---------------------------------------------------------- parking flow
 def test_entry_exit_flow_api(client):
     login(client)
     r = client.post("/api/entry", json={"plate": "wb02 ab 1234", "vehicle_type": "car"})
