@@ -14,6 +14,7 @@ RATES = Config.RATES
 T0 = datetime(2026, 1, 1, 10, 0, 0)
 
 
+
 # -------------------------------------------------------------- billing
 def test_grace_period_is_free():
     assert calculate_fee("car", T0, T0 + timedelta(minutes=5), RATES) == 0
