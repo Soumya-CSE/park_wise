@@ -15,7 +15,7 @@ T0 = datetime(2026, 1, 1, 10, 0, 0)
 
 
 
-# -------------------------------------------------------------- billing
+# --------------------------------------------------------- billing
 def test_grace_period_is_free():
     assert calculate_fee("car", T0, T0 + timedelta(minutes=5), RATES) == 0
 
@@ -59,7 +59,7 @@ def login(client, user="admin", pw="Admin@12345"):
     return client.post("/login", data={"username": user, "password": pw}, follow_redirects=True)
 
 
-# ------------------------------------------------------------ authentication
+# ---------------------------------------------------------- authentication
 def test_login_required_redirect(client):
     r = client.get("/")
     assert r.status_code == 302 and "/login" in r.headers["Location"]
