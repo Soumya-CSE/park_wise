@@ -1,7 +1,6 @@
 import math
 from datetime import datetime
 
-
 def calculate_fee(vehicle_type, entry, exit_, rates, lost_ticket=False, lost_penalty=0):
     """Return the fee for a stay.
 
@@ -40,4 +39,5 @@ def duration_text(entry: datetime, exit_: datetime) -> str:
     total = int((exit_ - entry).total_seconds() // 60)
     h, m = divmod(total, 60)
     return f"{h}h {m}m"
+
 
