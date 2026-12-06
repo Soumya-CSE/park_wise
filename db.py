@@ -1,7 +1,6 @@
 import os
 import sqlite3
 from datetime import datetime
-
 from flask import current_app, g
 from werkzeug.security import generate_password_hash
 
@@ -65,6 +64,7 @@ def seed_defaults(db):
             "INSERT INTO users (username, password_hash, role) VALUES (?, ?, 'attendant')",
             ("attendant", generate_password_hash(os.environ.get("ATTENDANT_PASSWORD", "Attend@12345"))),
         )
+
 
 
 def init_app(app):
