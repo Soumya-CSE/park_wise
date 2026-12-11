@@ -8,41 +8,6 @@ The application automates parking operations, including vehicle entry and exit, 
 
 ## 📸 Screenshots
 
-### 1. Dashboard
-Displays real-time parking occupancy, vehicle statistics, parking slot status, currently parked vehicles, and revenue information.
-
-![Smart Parking Dashboard](docs/screenshots/dashboard.png)
-
-### 2. Vehicle Entry & Exit
-
-| Vehicle Entry | Live Fee Quote |
-|---|---|
-| ![Vehicle Entry](docs/screenshots/entry-ticket.png) | ![Fee Quote](docs/screenshots/exit-quote.png) |
-| Issues parking tickets and automatically assigns slots. | Displays the current parking fee before checkout. |
-
-### 3. Billing & Reservations
-
-| Exit Receipt | Reservations |
-|---|---|
-| ![Exit Receipt](docs/screenshots/exit-receipt.png) | ![Reservations](docs/screenshots/reservations.png) |
-| Automatically calculates parking charges. | Allows users to reserve parking slots for 30 minutes. |
-
-### 4. Parking History
-
-Search and view previous parking sessions, including vehicle numbers, entry and exit times, and payment details.
-
-![Parking History](docs/screenshots/history.png)
-
-### 5. Admin Management
-
-| Slot Management | Audit Log |
-|---|---|
-| ![Admin Slots](docs/screenshots/admin-slots.png) | ![Audit Log](docs/screenshots/audit-log.png) |
-| Add parking slots and manage maintenance status. | Track system activities, user actions, and IP addresses. |
-
-### 6. Login Page
-
-![Login Page](docs/screenshots/login.png)
 
 ---
 
