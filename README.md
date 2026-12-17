@@ -22,6 +22,8 @@ The application automates parking operations, including vehicle entry and exit, 
 
 <img width="1898" height="901" alt="Screenshot 2026-11-18 160816" src="https://github.com/user-attachments/assets/2e9ff32d-a4bf-44b4-aa27-180466a0024e" />
 
+### Exit & Billing
+
 <img width="1900" height="902" alt="Screenshot 2026-11-18 160830" src="https://github.com/user-attachments/assets/00a10501-38b8-49a8-8657-8d001c12284e" />
 
 <img width="1897" height="902" alt="Screenshot 2026-11-18 160842" src="https://github.com/user-attachments/assets/db9e75e9-aebd-4b84-896b-5ee95a2e07ef" />
