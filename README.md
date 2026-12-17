@@ -4,7 +4,6 @@ A full-stack **Smart Parking Management System** built using **Python Flask, SQL
 
 The application automates parking operations, including vehicle entry and exit, smart slot allocation, automatic billing, reservations, role-based access control, and audit logging.
 
----
 
 ## 📸 Screenshots
 
