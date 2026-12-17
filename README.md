@@ -33,6 +33,8 @@ The application automates parking operations, including vehicle entry and exit, 
 
 <img width="1901" height="906" alt="Screenshot 2026-11-18 160857" src="https://github.com/user-attachments/assets/168ee63a-5334-4d1c-a669-16523e3f5986" />
 
+### 
+
 <img width="1878" height="902" alt="Screenshot 2026-11-18 160912" src="https://github.com/user-attachments/assets/ade593d8-53dc-4388-800d-05390811cabe" />
 
 <img width="1896" height="892" alt="Screenshot 2026-11-18 160927" src="https://github.com/user-attachments/assets/be203cc1-7c17-400f-adb9-6d3b5e2ba2dc" />
