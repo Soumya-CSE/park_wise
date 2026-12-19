@@ -17,11 +17,11 @@ The application automates parking operations, including vehicle entry and exit, 
 
 <img width="1898" height="896" alt="Screenshot 2026-11-18 160803" src="https://github.com/user-attachments/assets/e0d6b286-8739-4a3d-b492-2bd6a3236344" />
 
-### Vahicle Entry
+### 🚗 Vahicle Entry
 
 <img width="1898" height="901" alt="Screenshot 2026-11-18 160816" src="https://github.com/user-attachments/assets/2e9ff32d-a4bf-44b4-aa27-180466a0024e" />
 
-### Exit & Billing
+### 🧾 Exit & Billing
 
 <img width="1900" height="902" alt="Screenshot 2026-11-18 160830" src="https://github.com/user-attachments/assets/00a10501-38b8-49a8-8657-8d001c12284e" />
 
